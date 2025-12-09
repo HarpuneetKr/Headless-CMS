@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title id="page-title">Dashboard Kit - Overview</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="dashboard-wrapper">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <div class="logo">
+            <div class="logo-icon"><i class="bi bi-circle-fill"></i></div>
+            <span id="logo-text">Dashboard Kit</span>
+          </div>
+        </div>
+        <nav class="sidebar-nav" id="sidebar-nav">
+          <!-- Dynamic nav items here -->
+        </nav>
+        <div class="sidebar-footer" id="sidebar-footer">
+          <!-- Dynamic footer items here -->
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <!-- Header -->
+        <header class="content-header">
+          <h1 id="header-title">Overview</h1>
+          <div class="header-actions">
+            <button class="btn-icon"><i class="bi bi-search"></i></button>
+            <button class="btn-icon notification-btn"><i class="bi bi-bell"></i></button>
+            <div class="divider"></div>
+            <div class="user-profile">
+              <span class="user-name" id="user-name">Jones Ferdinand</span>
+              <img src="https://i.pravatar.cc/44?img=12" alt="User Avatar" class="user-avatar" id="user-avatar" />
+            </div>
+          </div>
+        </header>
+
+        <!-- Stats Cards (Dynamic Info Cards) -->
+        <section class="stats-grid" aria-label="Ticket Statistics" id="stats-grid">
+          <!-- Dynamic stats cards here -->
+        </section>
+
+        <!-- Content Grid -->
+        <section class="content-grid">
+          <!-- Row 1 - Chart and Stats -->
+          <div class="row-section">
+            <article class="chart-section" aria-labelledby="trends-title">
+              <div class="card">
+                <header class="card-header-custom">
+                  <div class="card-title-group">
+                    <h3 id="trends-title" class="card-title">Today's trends</h3>
+                    <p class="card-subtitle"><time id="trends-time" datetime="2019-05-25T21:41">as of 25 May 2019, 09:41 PM</time></p>
+                  </div>
+                  <div class="chart-legend" role="list">
+                    <div class="legend-item" role="listitem">
+                      <span class="legend-dot legend-today" aria-hidden="true"></span>
+                      <span class="legend-text">Today</span>
+                    </div>
+                    <div class="legend-item" role="listitem">
+                      <span class="legend-dot legend-yesterday" aria-hidden="true"></span>
+                      <span class="legend-text">Yesterday</span>
+                    </div>
+                  </div>
+                </header>
+                <div class="card-body-custom">
+                  <canvas id="trendsChart" role="img" aria-label="Line chart showing today's and yesterday's trends"></canvas>
+                </div>
+              </div>
+            </article>
+
+            <!-- Stats Card (Performance) -->
+            <aside class="card stats-card" aria-labelledby="stats-title">
+              <h3 id="stats-title" class="visually-hidden">Performance Statistics</h3>
+              <dl class="stats-list" id="performance-list">
+                <!-- Dynamic performance items here -->
+              </dl>
+            </aside>
+          </div>
+
+          <!-- Row 2 - Tickets Accordion and Tasks -->
+          <div class="row-section">
+            <!-- Tickets Accordion Section -->
+            <section class="accordion accordion-flush tickets-accordion-wrapper" id="ticketsAccordion" aria-label="Unresolved Tickets">
+              <article class="accordion-item">
+                <header class="accordion-header-custom" id="headingTickets">
+                  <div class="accordion-header-content">
+                    <div class="accordion-title-group">
+                      <h3 class="accordion-title" id="tickets-title">Unresolved tickets</h3>
+                      <p class="accordion-subtitle" id="tickets-subtitle">Group: <span class="subtitle-bold">Support</span></p>
+                    </div>
+                    <button class="btn-link-accordion" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTickets" aria-expanded="false" aria-controls="collapseTickets" aria-label="Toggle ticket details">
+                      <span class="link-text"></span>
+                    </button>
+                  </div>
+                </header>
+                <div id="collapseTickets" class="accordion-collapse collapse" aria-labelledby="headingTickets" data-bs-parent="#ticketsAccordion">
+                  <div class="accordion-body">
+                    <ul class="ticket-list" id="ticket-list">
+                      <!-- Dynamic tickets here -->
+                    </ul>
+                  </div>
+                </div>
+              </article>
+            </section>
+
+            <!-- Tasks Card -->
+            <aside class="card tasks-card" aria-labelledby="tasks-title">
+              <header class="card-header-custom">
+                <div class="card-title-group">
+                  <h3 id="tasks-title" class="card-title">Tasks</h3>
+                  <p class="card-subtitle" id="tasks-subtitle">Today</p>
+                </div>
+                <a href="#" class="link-view">View all</a>
+              </header>
+              <div class="card-body-custom">
+                <form class="task-create" onsubmit="return false;">
+                  <label for="taskInput" class="visually-hidden">Create new task</label>
+                  <input type="text" id="taskInput" class="task-input" placeholder="Create new task" />
+                  <button class="task-add-btn" type="submit" aria-label="Add task"><i class="bi bi-plus" aria-hidden="true"></i></button>
+                </form>
+                <ul class="task-list" id="task-list">
+                  <!-- Dynamic tasks here -->
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.5.0/chart.umd.min.js"></script>
+    <script src="src/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,59 @@
+{
+  "siteTitle": "Dashboard Kit - Overview",
+  "sidebar": {
+    "logo": "Dashboard Kit",
+    "navItems": [
+      { "icon": "bi bi-pie-chart-fill", "text": "Overview", "active": true },
+      { "icon": "bi bi-ticket", "text": "Tickets", "active": false },
+      { "icon": "bi bi-lightbulb", "text": "Ideas", "active": false },
+      { "icon": "bi bi-people", "text": "Contacts", "active": false },
+      { "icon": "bi bi-person", "text": "Agents", "active": false },
+      { "icon": "bi bi-file-text", "text": "Articles", "active": false }
+    ],
+    "footerItems": [
+      { "icon": "bi bi-gear", "text": "Settings" },
+      { "icon": "bi bi-box", "text": "Subscription" }
+    ]
+  },
+  "header": {
+    "title": "Overview",
+    "userName": "Jones Ferdinand",
+    "userAvatar": "https://i.pravatar.cc/44?img=12"
+  },
+  "stats": [
+    { "label": "Unresolved", "value": 60, "active": false },
+    { "label": "Overdue", "value": 16, "active": true },
+    { "label": "Open", "value": 43, "active": false },
+    { "label": "On hold", "value": 64, "active": false }
+  ],
+  "trends": {
+    "title": "Today's trends",
+    "subtitle": "as of 25 May 2019, 09:41 PM"
+  },
+  "performance": [
+    { "label": "Resolved", "value": 449 },
+    { "label": "Received", "value": 426 },
+    { "label": "Average first response time", "value": "33m" },
+    { "label": "Average response time", "value": "3h 8m" },
+    { "label": "Resolution within SLA", "value": "94%" }
+  ],
+  "tickets": {
+    "title": "Unresolved tickets",
+    "subtitle": "Group: Support",
+    "items": [
+      { "name": "Waiting on Feature Request", "number": 4238 },
+      { "name": "Awaiting Customer Response", "number": 1005 },
+      { "name": "Awaiting Developer Fix", "number": 914 },
+      { "name": "Pending", "number": 281 }
+    ]
+  },
+  "tasks": {
+    "title": "Tasks",
+    "subtitle": "Today",
+    "items": [
+      { "text": "Finish ticket update", "badge": "1d ago", "checked": false },
+      { "text": "Create new ticket example", "badge": "NEW", "checked": false },
+      { "text": "Update ticket report", "badge": "DEFAULT", "checked": true }
+    ]
+  }
+}
